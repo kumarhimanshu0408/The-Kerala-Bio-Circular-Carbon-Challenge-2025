@@ -1,0 +1,9 @@
+{
+  "total_synthetic_offset_kg_co2": 3355000.0,
+  "total_soil_carbon_kg_co2": 5368000.0,
+  "total_transport_emissions_kg_co2": 422973.98740062193,
+  "total_leaching_penalty_kg_co2": -6674293.196580241,
+  "total_dumping_penalty_kg_co2": 0.0,
+  "net_carbon_credit_kg_co2": 14974319.20917962,
+  "total_deliveries": 0
+}
